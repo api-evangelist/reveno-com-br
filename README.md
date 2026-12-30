@@ -1,4 +1,4 @@
-# LeadIA by Reveno
+# Reveno
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,25 +68,136 @@ LeadIA by Reveno is a Brazilian consultancy specializing in AI governance and ha
 
 **Areas:** Company · AI · Governance · Consulting · Brazil
 
-## LeadIA by Reveno on APIs.io
+## Reveno on APIs.io
 
-Everything profiled for LeadIA by Reveno is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reveno-com-br/](https://apis.io/providers/reveno-com-br/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Reveno is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reveno-com-br/](https://apis.io/providers/reveno-com-br/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [LeadIA API](https://apis.io/apis/reveno-com-br/leadia-api/) — API da LeadIA by Reveno providing AI governance data and services.
+- [Reveno Agentes API](https://apis.io/apis/reveno-com-br/reveno-com-br-agentes-api/) — The Agentes API from Reveno, for agentes.
+- [Reveno Barramento API](https://apis.io/apis/reveno-com-br/reveno-com-br-barramento-api/) — The Barramento API from Reveno, for barramento.
+- [Reveno Conectores API](https://apis.io/apis/reveno-com-br/reveno-com-br-conectores-api/) — The Conectores API from Reveno, for conectores.
+- [Reveno Conta API](https://apis.io/apis/reveno-com-br/reveno-com-br-conta-api/) — The Conta API from Reveno, for conta.
+- [Reveno CRM API](https://apis.io/apis/reveno-com-br/reveno-com-br-crm-api/) — The Crm API from Reveno, for crm.
+- [Reveno Dossie API](https://apis.io/apis/reveno-com-br/reveno-com-br-dossie-api/) — The Dossie API from Reveno, for dossie.
+- [Reveno Empresas API](https://apis.io/apis/reveno-com-br/reveno-com-br-empresas-api/) — The Empresas API from Reveno, for empresas.
+- [Reveno Enriquecer API](https://apis.io/apis/reveno-com-br/reveno-com-br-enriquecer-api/) — The Enriquecer API from Reveno, for enriquecer.
+- [Reveno Listas API](https://apis.io/apis/reveno-com-br/reveno-com-br-listas-api/) — The Listas API from Reveno, for listas.
+- [Reveno Mercado API](https://apis.io/apis/reveno-com-br/reveno-com-br-mercado-api/) — The Mercado API from Reveno, for mercado.
+- [Reveno Novidades API](https://apis.io/apis/reveno-com-br/reveno-com-br-novidades-api/) — The Novidades API from Reveno, for novidades.
+- [Reveno Parecidas API](https://apis.io/apis/reveno-com-br/reveno-com-br-parecidas-api/) — The Parecidas API from Reveno, for parecidas.
+- [Reveno Revelar API](https://apis.io/apis/reveno-com-br/reveno-com-br-revelar-api/) — The Revelar API from Reveno, for revelar.
+- [Reveno Uso API](https://apis.io/apis/reveno-com-br/reveno-com-br-uso-api/) — The Uso API from Reveno, for uso.
+- [Reveno Webhooks API](https://apis.io/apis/reveno-com-br/reveno-com-br-webhooks-api/) — The Webhooks API from Reveno, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Reveno Agentic Access](https://apis.io/agentic-access/reveno-com-br/reveno-com-br-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Reveno Com Br Context](https://apis.io/jsonld/reveno-com-br/reveno-com-br-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Reveno API Rules](https://apis.io/rules/reveno-com-br/reveno-com-br-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Reveno Authentication](https://apis.io/security/reveno-com-br/reveno-com-br-authentication/)
+- [Reveno Domain Security](https://apis.io/security/reveno-com-br/reveno-com-br-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Reveno Plans Pricing](https://apis.io/plans/reveno-com-br/reveno-com-br-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://reveno.com.br/)
+- [Documentation](https://reveno.com.br/en/guides)
+- [Terms of service](https://reveno.com.br/termos-de-uso)
+- [Privacy policy](https://reveno.com.br/en/privacy-policy)
+- [Status](https://reveno.com.br/status)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/reveno-com-br/](https://apis.io/providers/reveno-com-br/).
+**Kin Score 46.7** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 27.2 |
+| Access clarity | 40.0 |
+
+**Agent readiness 54.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 20.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reveno-com-br/](https://apis.io/providers/reveno-com-br/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LeadIA by Reveno: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Reveno: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
